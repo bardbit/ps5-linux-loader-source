@@ -1,0 +1,19 @@
+{
+  "name": "PS5 Linux loader (CachyOS build)",
+  "payloads": [
+    {
+      "id": "ps5-linux-loader-cachyos",
+      "name": "ps5-linux-loader (CachyOS build)",
+      "filename": "ps5-linux-loader-badfe48.elf",
+      "url": "https://github.com/abrocoma/PS5-CachyOS/releases/download/image-2026-12-16/ps5-linux-loader-badfe48.elf",
+      "description": "Official ps5-linux-loader built from main by the PS5-CachyOS author (firmware 3.00-13.60). Taken from release image-2026-12-16.",
+      "version": "badfe48",
+      "last_update": "2026-11-25",
+      "category": "Loaders",
+      "checksum": "779b341d3697526db6efb2ddc78212daa04d86694096eb86b9855f9b732c4ee3",
+      "author": "ps5-linux team, build by abrocoma",
+      "details_url": "https://raw.githubusercontent.com/abrocoma/PS5-CachyOS/main/README.md",
+      "source": "https://github.com/abrocoma/PS5-CachyOS/releases"
+    }
+  ]
+}
